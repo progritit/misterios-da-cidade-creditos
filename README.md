@@ -13,7 +13,7 @@ Repositório público separado para as fontes, autorias e condições de uso dos
 - `docs/ep007.html`: Recife: A Emparedada da Rua Nova — fontes do documentário e dos dois curtas.
 - `docs/style.css`: estilo responsivo compartilhado.
 
-A página EP007 mantém visíveis as reservas ainda abertas e distingue referências documentais, arquivos, materiais contemporâneos, reconstituições, narração, música e identidade sonora. As páginas não substituem a verificação das licenças nem a aprovação dos titulares.
+A página pública EP007, atualizada para o master audiovisual V02, reúne referências históricas, arquivos, materiais contemporâneos, reconstituições, narração, composições e identidade sonora. O conteúdo identifica as fontes efetivamente usadas e preserva os termos próprios de cada recurso, sem conceder uma licença global.
 
 ## GitHub Pages
 
